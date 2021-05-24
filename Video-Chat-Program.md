@@ -4,9 +4,9 @@
 ### 최종 커밋 시기
 2021.05.25
 # 위키
-### 용어 목록
-* 용어1
-* 용어2
+### 라이선스
+* GPL v2
+* Mit
 # 문서링크
 [Video Chat](https://github.com/anilshanbhag/videochat.git)
 
