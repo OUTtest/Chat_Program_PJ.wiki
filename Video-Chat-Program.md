@@ -9,8 +9,8 @@
 * Mit
 # 문서링크
 ### 사용 오픈소스
-[Video Chat](https://github.com/anilshanbhag/videochat.git)
+* [Video Chat](https://github.com/anilshanbhag/videochat.git)
 
-[Video Broadcast](https://github.com/AliEmreKeskin/Video-Broadcast-and-Chat.git)
+* [Video Broadcast](https://github.com/AliEmreKeskin/Video-Broadcast-and-Chat.git)
 
-[Webcam Paint](https://github.com/acl21/Webcam_Paint_OpenCV.git)
+* [Webcam Paint](https://github.com/acl21/Webcam_Paint_OpenCV.git)
